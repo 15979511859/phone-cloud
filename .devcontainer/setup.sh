@@ -10,7 +10,7 @@ sudo apt-get install -y --no-install-recommends \
   libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libgbm1 \
   libasound2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 \
   libpango-1.0-0 libcairo2 libgtk-3-0 libxshmfence1 libx11-xcb1 libxext6 \
-  libxshmfence1 libgbm1 libsecret-1-0
+  libxshmfence1 libgbm1 libsecret-1-0 libxtst6 libxss1 libxi6 libxcursor1 libxrender1 libdbus-1-3 libfontconfig1 libpangocairo-1.0-0
 
 mkdir -p "$HOME/.local/opt/chrome" "$HOME/.config/chrome-tiktok"
 CHROME_DIR="$HOME/.local/opt/chrome/chrome-linux64"
