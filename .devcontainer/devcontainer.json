@@ -1,0 +1,17 @@
+{
+  "name": "CloudPhone",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": {
+      "label": "云手机桌面 (noVNC)",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "bash .devcontainer/start.sh",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "4gb"
+  }
+}
